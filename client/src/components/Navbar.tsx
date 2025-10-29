@@ -14,7 +14,7 @@ export default function Navbar() {
             <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
               <Home className="w-5 h-5 text-primary-foreground" />
             </div>
-            <span className="font-accent font-bold text-xl">StudyStay</span>
+            <span className="font-accent font-bold text-xl">Studu</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-1">

@@ -9,14 +9,14 @@ const testimonials = [
     university: "Wits University",
     avatar: avatar1,
     rating: 5,
-    text: "Found my perfect accommodation in just 2 days! The platform is so easy to use and all listings are verified. Highly recommend!",
+    text: "Found my perfect accommodation in just 2 days! Studu is so easy to use and all listings are verified. Highly recommend!",
   },
   {
     name: "Sipho Ndlovu",
     university: "University of Pretoria",
     avatar: avatar2,
     rating: 5,
-    text: "As a first-year student, I was worried about finding safe accommodation. StudyStay made it stress-free and affordable!",
+    text: "As a first-year student, I was worried about finding safe accommodation. Studu made it stress-free and affordable!",
   },
   {
     name: "Lerato Mokoena",
