@@ -1,6 +1,7 @@
 import { Link } from "wouter";
-import { Home, Mail, Phone, Facebook, Twitter, Instagram } from "lucide-react";
+import { Mail, Phone, Facebook, Twitter, Instagram } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoImage from "@assets/value realty_1761739668921.jpg";
 
 const footerLinks = {
   company: [
@@ -28,11 +29,8 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center">
-                <Home className="w-5 h-5 text-primary-foreground" />
-              </div>
-              <span className="font-accent font-bold text-xl">Studu</span>
+            <div className="mb-4">
+              <img src={logoImage} alt="Studu" className="h-12" />
             </div>
             <p className="text-muted-foreground mb-4">
               South Africa's trusted platform for verified student accommodation. 
